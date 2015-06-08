@@ -1,7 +1,12 @@
 Resources
 
 **github**
+
 [https://github.com/raspberrypi](https://github.com/raspberrypi)
+
+**bare metal programming**
+
+[http://www.valvers.com/open-software/raspberry-pi/step01-bare-metal-programming-in-cpt1/](http://www.valvers.com/open-software/raspberry-pi/step01-bare-metal-programming-in-cpt1/)
 
 **Booting process**
 
